@@ -120,12 +120,6 @@
   "city": "Foley, MN"
  },
  {
-  "slug": "country-club",
-  "name": "Country Club",
-  "addr": "190 Country Club Road, Melrose, MN 56352",
-  "city": "Melrose, MN"
- },
- {
   "slug": "campus-east",
   "name": "Campus East",
   "addr": "1703 University Dr. SE, St. Cloud, MN 56304",

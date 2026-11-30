@@ -1,3 +1,14 @@
 [build]
   publish = "."
   command = ""
+
+# Country Club (Melrose) sold in 2026; send old links to the rentals search
+[[redirects]]
+  from = "/country-club.html"
+  to = "/rentals.html"
+  status = 301
+
+[[redirects]]
+  from = "/country-club"
+  to = "/rentals.html"
+  status = 301
