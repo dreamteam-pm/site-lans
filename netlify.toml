@@ -1,6 +1,8 @@
 [build]
-  publish = "."
-  command = ""
+  # Only website files, copied by scripts/build.mjs. Never ".", which puts the
+  # whole repo on the website.
+  publish = "dist"
+  command = "node --test tests/build.test.mjs && node scripts/build.mjs"
 
 # Country Club (Melrose) sold in 2026; send old links to the rentals search
 [[redirects]]
